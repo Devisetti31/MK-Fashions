@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamakodal Trends | Luxury Fashion Store</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div class="preloader" id="preloader">
+        <div class="preloader-wrapper">
+            <h1 class="preloader-logo">Mamakodal Trends</h1>
+            <div class="preloader-bar"></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo spa-trigger">Mamakodal Trends</a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active spa-trigger">Home</a></li>
+                <li><a href="#collections" class="nav-link spa-trigger">Collections</a></li>
+                <li><a href="#about" class="nav-link spa-trigger">About</a></li>
+                <li><a href="#reviews" class="nav-link spa-trigger">Reviews</a></li>
+                <li><a href="#contact" class="nav-link spa-trigger">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="nav-action-btn" id="searchToggle" aria-label="Search"><i
+                        class="fas fa-search"></i></button>
+                <button class="nav-action-btn id-view-trigger" data-target="profile" aria-label="Profile"><i
+                        class="fas fa-user"></i></button>
+                <button class="nav-action-btn" id="wishlistToggleBtn" aria-label="Wishlist"><i
+                        class="fas fa-heart"></i><span class="badge" id="wishlistCount">0</span></button>
+                <button class="nav-action-btn id-view-trigger" data-target="cart" aria-label="Cart"><i
+                        class="fas fa-shopping-bag"></i><span class="badge" id="cartCount">0</span></button>
+                <button class="nav-action-btn" id="themeToggle" aria-label="Toggle Theme"><i
+                        class="fas fa-moon"></i></button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <div class="search-dropdown-bar" id="searchDropdownBar">
+            <div class="search-bar-inner">
+                <input type="text" id="globalSearchInput"
+                    placeholder="Search premium traditional wear, luxury gowns, kurtis, accessories...">
+                <button id="closeSearchBtn"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="wishlist-drawer" id="wishlistDrawer">
+        <div class="drawer-header">
+            <h3>Your Wishlist</h3>
+            <button id="closeWishlistBtn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="drawer-content" id="wishlistDrawerItems">
+            <p class="empty-msg">Your wishlist is currently empty.</p>
+        </div>
+    </div>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+
+    <main id="spaContentWrapper">
+
+        <div id="view-marketplace" class="spa-view active">
+
+            <section id="home" class="luxury-hero">
+                <div class="hero-video-container">
+                    <video autoplay muted loop playsinline class="hero-bg-video">
+                        <source src="https://www.pexels.com/download/video/4265083/" type="video/mp4">
+                    </video>
+                    <div class="hero-overlay-dark"></div>
+                    <div class="hero-overlay-gradient"></div>
+                </div>
+
+                <div class="hero-particles" id="heroParticlesContainer"></div>
+
+                <div class="hero-editorial-content">
+                    <span class="hero-brand-tagline text-reveal">Mamakodal Trends</span>
+                    <div class="hero-separator"></div>
+                    <span class="hero-gold-subtitle text-reveal">Where Tradition Meets Modern Fashion</span>
+                    <h1 class="hero-main-title text-reveal">Discover Fashion<br>That Defines You</h1>
+                    <p class="hero-description text-reveal">
+                        Explore premium collections of traditional and modern clothing crafted for every occasion.
+                        Elevate your style with elegance, comfort, and confidence.
+                    </p>
+                    <div class="hero-action-cluster text-reveal">
+                        <a href="#collections" class="btn btn-hero-maroon spa-trigger">Shop Collections</a>
+                        <a href="#collections" class="btn btn-hero-glass id-filter-shortcut"
+                            data-filter="trending">Explore Trends</a>
+                    </div>
+                </div>
+
+                <a href="#collections" class="hero-scroll-indicator spa-trigger" aria-label="Scroll Down">
+                    <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+                    <span class="scroll-label">Discover More</span>
+                    <i class="fas fa-chevron-down scroll-arrow"></i>
+                </a>
+            </section>
+
+            <section class="home-promo-dashboard">
+                <div class="section-header-block">
+                    <span class="sub-title">Curated Curations</span>
+                    <h2 class="main-title">Seasonal Paradigms</h2>
+                    <div class="title-gold-line"></div>
+                </div>
+                <div class="promo-grid">
+                    <div class="promo-card"
+                        style="background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=600&auto=format&fit=crop');">
+                        <div class="promo-overlay"></div>
+                        <div class="promo-content">
+                            <h3>Traditional Heritage</h3>
+                            <p>Handwoven Sarees & Suits</p>
+                            <a href="#collections" class="promo-link id-filter-shortcut"
+                                data-filter="Traditional">Explore Heritage</a>
+                        </div>
+                    </div>
+                    <div class="promo-card"
+                        style="background-image: url('https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=600&auto=format&fit=crop');">
+                        <div class="promo-overlay"></div>
+                        <div class="promo-content">
+                            <h3>Modern Contemporary</h3>
+                            <p>Elegance redefined for daily luxury</p>
+                            <a href="#collections" class="promo-link id-filter-shortcut" data-filter="Women">View Modern
+                                Look</a>
+                        </div>
+                    </div>
+                    <div class="promo-card"
+                        style="background-image: url('https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=600&auto=format&fit=crop');">
+                        <div class="promo-overlay"></div>
+                        <div class="promo-content">
+                            <h3>The Luxe Edit</h3>
+                            <p>Premium statements for gala occasions</p>
+                            <a href="#collections" class="promo-link id-filter-shortcut" data-filter="Men">Discover
+                                Men's Style</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="collections" class="collections-engine-section">
+                <div class="section-header-block">
+                    <span class="sub-title">Premium Assortments</span>
+                    <h2 class="main-title">Our Master Catalog</h2>
+                    <div class="title-gold-line"></div>
+                </div>
+
+                <div class="catalog-controls-container">
+                    <div class="category-tabs-row" id="categoryTabsRow">
+                        <button class="tab-btn active" data-category="all">All Masterpieces</button>
+                        <button class="tab-btn" data-category="Men">Men</button>
+                        <button class="tab-btn" data-category="Women">Women</button>
+                        <button class="tab-btn" data-category="Kids">Kids</button>
+                        <button class="tab-btn" data-category="Traditional">Traditional</button>
+                        <button class="tab-btn" data-category="Accessories">Accessories</button>
+                    </div>
+
+                    <div class="sorting-filtering-interface">
+                        <div class="filter-group">
+                            <label for="catalogSortSelector"><i class="fas fa-sort-amount-down"></i> Sort:</label>
+                            <select id="catalogSortSelector">
+                                <option value="default">Featured Selection</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Top Customer Rated</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="catalogSearchInput"><i class="fas fa-filter"></i> Filter text:</label>
+                            <input type="text" id="catalogSearchInput" placeholder="Refine inside category...">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-showcase-grid" id="productGridDestination">
+                </div>
+            </section>
+
+            <section id="about" class="brand-about-section">
+                <div class="about-editorial-split">
+                    <div class="about-image-collage">
+                        <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?q=80&w=600&auto=format&fit=crop"
+                            alt="Premium Apparel Tailoring" class="collage-img secondary-img">
+                        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&w=500&auto=format&fit=crop"
+                            alt="Luxe Traditional Weaving" class="collage-img primary-img">
+                    </div>
+                    <div class="about-text-content">
+                        <span class="sub-title">Our Legacy Architecture</span>
+                        <h2>About Mamakodal Trends</h2>
+                        <p class="lead-paragraph">
+                            Mamakodal Trends brings together traditional elegance and contemporary fashion. Our mission
+                            is to provide premium quality clothing that reflects culture, style, and individuality.
+                        </p>
+                        <p class="body-paragraph">
+                            Every ensemble housed inside our collections is a multi-generational design language
+                            synthesized directly with cutting edge manufacturing execution. We source artisan textiles
+                            globally to preserve classical heritage while pushing contemporary structural fits.
+                        </p>
+
+                        <div class="brand-stats-array" id="brandStatsArray">
+                            <div class="stat-unit">
+                                <span class="stat-num" data-stop="15000">0</span><span class="stat-plus">+</span>
+                                <p class="stat-label">Connoisseurs Served</p>
+                            </div>
+                            <div class="stat-unit">
+                                <span class="stat-num" data-stop="98">0</span><span class="stat-plus">%</span>
+                                <p class="stat-label">Retain Rating</p>
+                            </div>
+                            <div class="stat-unit">
+                                <span class="stat-num" data-stop="45">0</span><span class="stat-plus">+</span>
+                                <p class="stat-label">Artisan Guilds</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="value-props-container">
+                    <div class="value-card">
+                        <div class="card-icon"><i class="fas fa-crown"></i></div>
+                        <h3>Premium Quality</h3>
+                        <p>Strict triple-tiered quality checking pipeline for structural perfection across fabrics.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Latest Fashion Trends</h3>
+                        <p>Weekly stylistic catalog refreshes balancing seasonal drops with traditional outputs.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon"><i class="fas fa-tags"></i></div>
+                        <h3>Affordable Pricing</h3>
+                        <p>Direct from craftsman operational scaling models eliminating baseline middleware inflation
+                            layers.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <h3>Fast Delivery</h3>
+                        <p>Prioritized international fulfillment tracks ensuring your statements land safely within
+                            rapid turnarounds.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Secure Payments</h3>
+                        <p>End-to-end multi-layer payment cryptographic tokens securing your data profiles completely.
+                        </p>
+                    </div>
+                    <div class="value-card">
+                        <div class="card-icon"><i class="fas fa-hearthead"></i><i class="fas fa-headset"></i></div>
+                        <h3>Excellent Service</h3>
+                        <p>24/7 client-facing dedicated concierge support pipelines mapping specific fit consultations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="fashion-gallery-canvas">
+                    <div class="gallery-track-header">
+                        <span class="sub-title">Visual Manifestos</span>
+                        <h3>The Living Lookbook</h3>
+                    </div>
+                    <div class="gallery-mosaic-grid">
+                        <div class="mosaic-cell"><img
+                                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZmFzaGlvbiUyMG1vZGVsfGVufDB8fDB8fHww"
+                                alt="Lookbook Shot 1"></div>
+                        <div class="mosaic-cell"><img
+                                src="https://images.unsplash.com/photo-1562572159-4efc207f5aff?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmFzaGlvbiUyMG1vZGVsfGVufDB8fDB8fHww"
+                                alt="Lookbook Shot 2"></div>
+                        <div class="mosaic-cell"><img
+                                src="https://images.unsplash.com/photo-1608748010899-18f300247112?q=80&w=400&auto=format&fit=crop"
+                                alt="Lookbook Shot 3"></div>
+                        <div class="mosaic-cell"><img
+                                src="https://images.unsplash.com/photo-1578632292335-df3abbb0d586?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGZhc2hpb24lMjBtb2RlbHxlbnwwfHwwfHx8MA%3D%3D"
+                                alt="Lookbook Shot 4"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reviews" class="testimonials-slider-section">
+                <div class="section-header-block">
+                    <span class="sub-title">Client Verdicts</span>
+                    <h2 class="main-title">4.9/5 Customer Satisfaction</h2>
+                    <div class="title-gold-line"></div>
+                </div>
+
+                <div class="testimonial-slider-container">
+                    <div class="testimonial-slider-track" id="testimonialSliderTrack">
+                        <div class="testimonial-card">
+                            <div class="client-avatar-row">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop"
+                                    alt="Aishwarya R.">
+                                <div class="avatar-meta">
+                                    <h4>Aishwarya R.</h4>
+                                    <div class="stars-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <p class="review-text">"Excellent quality and elegant designs. The gold stitch embroidery
+                                work on the luxury saree sequence blew past my highest expectations. Truly magnificent
+                                craft structure!"</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="client-avatar-row">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop"
+                                    alt="Vikram S.">
+                                <div class="avatar-meta">
+                                    <h4>Vikram S.</h4>
+                                    <div class="stars-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i></div>
+                                </div>
+                            </div>
+                            <p class="review-text">"Beautiful traditional collections. Finding wedding-tier sherwanis
+                                with custom tailored structural fits straight out of the box used to be impossible.
+                                Mamakodal changes the equation completely."</p>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="client-avatar-row">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop"
+                                    alt="Priya K.">
+                                <div class="avatar-meta">
+                                    <h4>Priya K.</h4>
+                                    <div class="stars-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star-i-half"><i class="fas fa-star"></i></i></div>
+                                </div>
+                            </div>
+                            <p class="review-text">"Fast delivery and amazing service. I needed a custom party dress
+                                modified for a critical luxury launch event within a strict 72 hour window. Support
+                                delivered effortlessly."</p>
+                        </div>
+                    </div>
+
+                    <div class="slider-nav-arrows">
+                        <button id="slidePrevBtn" aria-label="Previous Review"><i
+                                class="fas fa-arrow-left"></i></button>
+                        <button id="slideNextBtn" aria-label="Next Review"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="concierge-contact-section">
+                <div class="section-header-block">
+                    <span class="sub-title">Direct Connection Portal</span>
+                    <h2 class="main-title">Contact Our Desk</h2>
+                    <div class="title-gold-line"></div>
+                </div>
+
+                <div class="contact-split-framework">
+                    <div class="contact-cards-side">
+                        <div class="info-meta-card">
+                            <div class="card-icon"><i class="fas fa-building"></i></div>
+                            <div>
+                                <h4>Corporate Flagship Maison</h4>
+                                <p>Mamakodal Trends Building, Suite 700, High-End Fashion Avenue, Hyderabad, Telangana,
+                                    India</p>
+                            </div>
+                        </div>
+                        <div class="info-meta-card">
+                            <div class="card-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4>Direct Line Connection</h4>
+                                <p>+91 98765 43211 / +91 91234 56789</p>
+                            </div>
+                        </div>
+                        <div class="info-meta-card">
+                            <div class="card-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Electronic Communications</h4>
+                                <p>info@mamakodaltrends.com / support@mamakodal.com</p>
+                            </div>
+                        </div>
+                        <div class="info-meta-card">
+                            <div class="card-icon"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <h4>Operational Consultation Shifts</h4>
+                                <p>Monday – Saturday: 09:00 AM – 09:00 PM IST<br>Sunday Luxury Showcase Appts Only</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-side">
+                        <form id="secureConciergeForm" novalidate>
+                            <div class="form-row-double">
+                                <div class="form-input-wrapper">
+                                    <input type="text" id="contactName" required placeholder=" ">
+                                    <label for="contactName">Your Full Name</label>
+                                    <span class="err-msg">Name token is required.</span>
+                                </div>
+                                <div class="form-input-wrapper">
+                                    <input type="email" id="contactEmail" required placeholder=" ">
+                                    <label for="contactEmail">Secure Email Address</label>
+                                    <span class="err-msg">Valid email architecture mandatory.</span>
+                                </div>
+                            </div>
+                            <div class="form-row-double">
+                                <div class="form-input-wrapper">
+                                    <input type="tel" id="contactPhone" placeholder=" ">
+                                    <label for="contactPhone">Mobile Number (Optional)</label>
+                                </div>
+                                <div class="form-input-wrapper">
+                                    <input type="text" id="contactSubject" required placeholder=" ">
+                                    <label for="contactSubject">Subject Matter</label>
+                                    <span class="err-msg">Subject reference code missing.</span>
+                                </div>
+                            </div>
+                            <div class="form-input-wrapper text-area-wrapper">
+                                <textarea id="contactMessage" rows="5" required placeholder=" "></textarea>
+                                <label for="contactMessage">Detail your stylistic request or order challenge...</label>
+                                <span class="err-msg">Message body content cannot be empty.</span>
+                            </div>
+                            <button type="submit" class="btn btn-hero-maroon"
+                                style="width: 100%; border: none; cursor: pointer;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="map-placeholder-frame">
+                    <div class="map-overlay-tint"></div>
+                    <div class="map-content-prompt">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h4>Interactive Digital Showroom Map</h4>
+                        <p>Geolocated tracking locked to flagship coordinates in Hyderabad. Click to launch global
+                            directions matrix.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="view-cart" class="spa-view tabbed-utility-view">
+            <div class="utility-content-frame">
+                <div class="utility-view-header">
+                    <h2><i class="fas fa-shopping-bag"></i> Your Digital Shopping Bag</h2>
+                    <button class="btn-close-view id-view-closer"><i class="fas fa-arrow-left"></i> Back To
+                        Store</button>
+                </div>
+
+                <div class="cart-split-layout">
+                    <div class="cart-items-manifest" id="cartManifestTarget">
+                    </div>
+
+                    <div class="cart-financials-sidebar">
+                        <h3>Order Ledger Summary</h3>
+                        <div class="ledger-row"><span>Subtotal Baseline:</span><span id="ledgerSubtotal">₹0.00</span>
+                        </div>
+                        <div class="ledger-row"><span>Tax (GST Processing 12%):</span><span id="ledgerTax">₹0.00</span>
+                        </div>
+                        <div class="ledger-row"><span>Premium Courier Shipping:</span><span
+                                id="ledgerShipping">₹0.00</span></div>
+                        <hr class="ledger-divider">
+                        <div class="ledger-row final-total-row"><span>Grand Aggregate Total:</span><span
+                                id="ledgerGrandTotal">₹0.00</span></div>
+
+                        <div class="checkout-actions-block">
+                            <button class="btn btn-hero-maroon" id="checkoutExecutionBtn"
+                                style="width: 100%; margin-bottom: 12px; border:none; cursor:pointer;">Proceed to Secure
+                                Checkout</button>
+                            <button class="btn btn-hero-glass id-view-closer"
+                                style="width: 100%; text-align: center;">Continue Curating Styles</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="view-profile" class="spa-view tabbed-utility-view">
+            <div class="utility-content-frame">
+                <div class="utility-view-header">
+                    <h2><i class="fas fa-id-card"></i> Connoisseur Profile Dashboard</h2>
+                    <button class="btn-close-view id-view-closer"><i class="fas fa-arrow-left"></i> Back To
+                        Store</button>
+                </div>
+
+                <div class="profile-dashboard-split">
+                    <div class="profile-sidebar-card">
+                        <div class="profile-avatar-wrapper">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop"
+                                id="profileDisplayImage" alt="User Avatar">
+                            <label for="avatarUploadInput" class="avatar-change-label"><i
+                                    class="fas fa-camera"></i></label>
+                            <input type="file" id="avatarUploadInput" accept="image/*" style="display: none;">
+                        </div>
+                        <h3 id="sidebarDisplayName">Connoisseur Guest</h3>
+                        <p id="sidebarDisplayEmail">guest@mamakodaltrends.com</p>
+                        <div class="badge-status-gold"><i class="fas fa-award"></i> Royal Gold Elite Tier Member</div>
+                    </div>
+
+                    <div class="profile-data-tabs-area">
+                        <div class="profile-nav-headers">
+                            <button class="pro-tab-btn active" data-sub="account">Account Settings</button>
+                            <button class="pro-tab-btn" data-sub="orders">My Orders Ledger</button>
+                        </div>
+
+                        <div class="profile-sub-panel active" id="pro-panel-account">
+                            <form id="profileMutationForm">
+                                <div class="form-row-double">
+                                    <div class="form-input-wrapper">
+                                        <input type="text" id="profName" value="Connoisseur Guest" required
+                                            placeholder=" ">
+                                        <label for="profName">Full Name</label>
+                                    </div>
+                                    <div class="form-input-wrapper">
+                                        <input type="email" id="profEmail" value="guest@mamakodaltrends.com" required
+                                            placeholder=" ">
+                                        <label for="profEmail">Secure Email Address</label>
+                                    </div>
+                                </div>
+                                <div class="form-row-double">
+                                    <div class="form-input-wrapper">
+                                        <input type="tel" id="profMobile" value="+91 98480 22345" required
+                                            placeholder=" ">
+                                        <label for="profMobile">Mobile Reference Phone</label>
+                                    </div>
+                                    <div class="form-input-wrapper">
+                                        <input type="text" id="profAddress" value="Avenue 4, Banjara Hills, Hyderabad"
+                                            required placeholder=" ">
+                                        <label for="profAddress">Primary Destination Address</label>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-hero-maroon"
+                                    style="border: none; cursor: pointer;">Save Profile Modifications</button>
+                            </form>
+                        </div>
+
+                        <div class="profile-sub-panel" id="pro-panel-orders">
+                            <div class="orders-history-container" id="ordersHistoryContainerTarget">
+                                <p class="empty-msg">No structural purchase orders identified inside this token profile.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="luxury-footer">
+        <div class="footer-primary-grid">
+            <div class="footer-brand-column">
+                <h3>Mamakodal Trends</h3>
+                <p class="footer-desc">Where Tradition Meets Modern Fashion. We design modern premium ethnic apparel
+                    built to amplify individual style markers with baseline comfort layers.</p>
+                <div class="footer-socials-row">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Quick Exploration Links</h4>
+                <ul>
+                    <li><a href="#home" class="spa-trigger">Home Platform Base</a></li>
+                    <li><a href="#collections" class="spa-trigger">Catalog Collections</a></li>
+                    <li><a href="#about" class="spa-trigger">Brand Story Architecture</a></li>
+                    <li><a href="#reviews" class="spa-trigger">Client Verification Records</a></li>
+                    <li><a href="#contact" class="spa-trigger">Concierge Desk Channels</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Curated Categories</h4>
+                <ul>
+                    <li><a href="#collections" class="id-filter-shortcut" data-filter="Men">Men's Editorial Lines</a>
+                    </li>
+                    <li><a href="#collections" class="id-filter-shortcut" data-filter="Women">Women's Luxury Gowns</a>
+                    </li>
+                    <li><a href="#collections" class="id-filter-shortcut" data-filter="Kids">Kids Designer Heritage</a>
+                    </li>
+                    <li><a href="#collections" class="id-filter-shortcut" data-filter="Traditional">Artisan Sarees &
+                            Kurtis</a></li>
+                    <li><a href="#collections" class="id-filter-shortcut" data-filter="Accessories">Footwear & Watches
+                            Hub</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-news-column">
+                <h4>The Insider Newsletter</h4>
+                <p>Subscribe to receive high-end seasonal lookbook updates, priority invitations, and pricing
+                    advantages.</p>
+                <form id="newsletterForm" class="footer-subscribe-form" novalidate>
+                    <input type="email" id="newsletterEmail" required placeholder="Enter secure email...">
+                    <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-copyright-row">
+            <p>&copy; 2026 Mamakodal Trends. All Rights Reserved. Crafted with Premium Design Integrity.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top-btn" id="scrollToTopBtn" aria-label="Scroll to top of application page"><i
+            class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
